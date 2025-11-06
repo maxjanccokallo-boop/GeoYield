@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">GeoYield</string>
+
+    <string name="default_web_client_id">150389835518-60lidb8g94i14gutl8b8d2sef3ka327j.apps.googleusercontent.com</string>
+
+    <string name="facebook_app_id">1175160017821473</string>
+
+    <string name="facebook_client_token">TU_CLIENT_TOKEN_DE_FACEBOOK</string>
+
+    <string name="fb_login_protocol_scheme">fb1175160017821473</string>
+
+</resources>

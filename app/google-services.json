@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "150389835518",
+    "project_id": "geoyield",
+    "storage_bucket": "geoyield.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150389835518:android:c48214cab4da73cd6a07af",
+        "android_client_info": {
+          "package_name": "com.example.geoyield"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "150389835518-6v63bks41apjtilu89m7ua94ut4qt4c0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.geoyield",
+            "certificate_hash": "fc6d1f9702545321e83371dbb5a5e0d2978d2537"
+          }
+        },
+        {
+          "client_id": "150389835518-60lidb8g94i14gutl8b8d2sef3ka327j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpSg_qj2M97CbnnxjbQ-ttlyJej6i9r5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "150389835518-60lidb8g94i14gutl8b8d2sef3ka327j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
